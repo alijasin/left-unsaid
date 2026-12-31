@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Left Unsaid · Reading example</title>
+<style>
+body{margin:0;background:#f7f4ed;color:#292724;font:18px/1.6 Georgia,serif}
+main{max-width:620px;margin:8vh auto;padding:24px}h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.1}
+small,summary{font:600 14px/1.5 system-ui,sans-serif;color:#61584c}
+button{font:inherit;color:inherit;background:#e9dfc5;border:0;border-radius:4px;padding:3px 6px;cursor:pointer;text-align:left}
+button:focus-visible,summary:focus-visible{outline:2px solid #55411c;outline-offset:3px}
+aside{border-left:3px solid #a68a51;padding:0 16px;margin:18px 0}
+</style>
+<main><small>LEFT UNSAID · READING EXAMPLE</small><h1>The Merchant of Venice</h1>
+<p>Act I, Scene 1 · Antonio</p>
+<p><button id="line" aria-expanded="false" aria-controls="note">In sooth I know not why I am so sad,</button><br>
+It wearies me, you say it wearies you;</p>
+<aside id="note" hidden><strong>Reading note</strong><p>Antonio opens with a feeling whose cause he cannot name. The repeated “wearies” makes his sadness a shared conversation.</p></aside>
+<small>William Shakespeare · Project Gutenberg, ebook 1515</small>
+<p><a href="merchant/source.txt">Source text and license</a></p>
+</main><script>
+const line=document.getElementById('line'),note=document.getElementById('note');
+line.addEventListener('click',()=>{note.hidden=!note.hidden;line.setAttribute('aria-expanded',String(!note.hidden));});
+</script></html>

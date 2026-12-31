@@ -1,0 +1,24 @@
+// Generated from public/index.html by scripts/prepare-reader.mjs.
+import ReaderHero from './reader-hero.jsx';
+import GlobalSearch from './global-search.jsx';
+import AccountMenu from './account-menu.jsx';
+import SiteLinks from './site-links.jsx';
+import CommunityAnnotations from './community-annotations.jsx';
+import { getClerkSettings } from '../lib/clerk-settings.js';
+import SiteHeader from './site-header.jsx';
+import SiteFooter from './site-footer.jsx';
+export default function ReaderMarkup({play,initialScene}) {
+return <div id="reader-app" data-play={play.slug} data-play-title={play.title} data-text-url={`/plays/${play.slug}.json`}>
+<a className="skip" href="#reader">Skip to the play</a><div id="progress" aria-hidden="true"></div>
+<SiteHeader strap="Read between the lines." navLabel="Reading tools"><button id="contents">Contents <span aria-hidden="true">☰</span></button><button id="characters">Characters</button><GlobalSearch /><button id="search-open" hidden>Search this play</button><SiteLinks /><AccountMenu /></SiteHeader>
+<ReaderHero play={play} />
+<section className="scene-heading wrap"><div className="eyebrow" id="scene-kicker"></div><h2 id="scene-title">Opening the text…</h2><div className="scene-meta"><span id="location"></span></div><details id="context"><summary>The scene, at a glance</summary><p id="scene-summary"></p><p className="thread" id="scene-thread"></p></details></section><div className="scene-bar"><div className="scene-controls"><button id="previous-scene" aria-label="Previous scene">←</button><div className="scene-picker" id="scene-picker"><button id="scene-select" aria-label="Choose act and scene" aria-expanded="false" aria-controls="scene-menu"><span id="scene-select-label">Act I · Scene 1</span><span className="picker-chevron" aria-hidden="true">⌄</span></button><div id="scene-menu" className="scene-menu" aria-label="Choose act and scene" role="region" hidden><div className="picker-heading">FIND YOUR SCENE</div><div className="act-tabs" id="act-tabs" role="group" aria-label="Choose an act"></div><div id="scene-options" className="scene-options" data-section-pages={play.sections ? "true" : undefined} role="group" aria-label="Scenes in selected act">{play.sections?.map(s=><a key={s.key} className="scene-option section-fallback" href={'/plays/'+play.slug+'/sections/'+s.key}>{s.label}</a>)}</div></div></div><button id="next-scene" aria-label="Next scene">→</button></div><button id="scene-notes" className="scene-notes-button" aria-label="Reader notes" title="Reader notes">Notes</button><button id="highlights" aria-pressed="true">Highlights on</button></div>
+
+<main className="wrap" id="reader" tabIndex="-1"><article id="passage" aria-label="Reading text"><div className="initial-reading">{initialScene?.blocks?.map((block,index)=><div key={index} className={block.type==='stage'?'stage':'speech'}>{block.speaker&&<strong>{block.speaker}</strong>}<p style={{whiteSpace:'pre-line'}}>{block.text}</p></div>)}</div></article><div className="reader-margin"><div className="annotation-idle"><span className="eyebrow">IN THE MARGINS</span><p>Every line has<br />more to say.</p><small>Click a highlight to explore its readings.<br />Use the ＋ beside a line to add yours.</small></div><div id="community-panel-mount"></div><aside id="annotation" className="annotation" aria-label="Annotation"><div className="note-top"><span>NOTES</span><span id="note-counter"></span><button id="close-note" className="mobile-close" aria-label="Close annotation">×</button></div><div className="note-body"><span id="note-tag" hidden></span><span id="note-author" hidden></span><span id="note-title" hidden></span><blockquote id="note-quote"></blockquote><p id="note-body"></p><p id="note-why"></p></div><div className="note-nav"><button id="previous-note">← Previous note</button><button id="next-note">Next note →</button></div></aside></div></main>
+<CommunityAnnotations authEnabled={getClerkSettings().enabled} playSlug={play.slug} />
+<div className="end-scene wrap"><div><span className="eyebrow" id="end-label"></span><p id="end-caption"></p></div><button id="continue">Continue reading →</button></div>
+<SiteFooter description="A little context goes a long way."><p>Complete text from <a href={play.source} target="_blank" rel="noopener">{play.sourceLabel}</a>. <a href={play.sourceText} target="_blank">Source text & license</a>.</p><p>An independent reading companion. Reader contributions are credited to their authors. Spelling and speaker assignments follow this source edition.</p></SiteFooter>
+<dialog id="library" aria-labelledby="library-title"><div className="dialog-head"><div><span className="eyebrow" id="library-kicker">YOUR READING COMPANION</span><h2 id="library-title">Contents</h2></div><button id="close-library" aria-label="Close panel">×</button></div><div id="library-tools"></div><div id="library-content"></div></dialog>
+<div id="error" role="alert" hidden></div>
+</div>;
+}

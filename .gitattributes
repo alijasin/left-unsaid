@@ -1,0 +1,4 @@
+# Preserve the original downloaded bytes and their recorded SHA-256 checksums.
+/sources/shakespeare/*.html -text
+/public/texts/*.txt -text
+/sources/world/* -text

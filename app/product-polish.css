@@ -1,0 +1,58 @@
+/* One quiet visual language for account, reading and contributions. */
+.moderator-badge{display:inline-block;vertical-align:-3px;flex-shrink:0;margin-right:5px}.admin-page header nav a,.community-actions button{display:inline-flex;align-items:center}
+.account-controls{display:flex;align-items:center;gap:3px}.account-identity{display:inline-flex;align-items:center;gap:9px;min-height:44px;text-decoration:none;font:12px Arial,sans-serif}.account-avatar{display:block;width:32px;height:32px;border-radius:50%;background:var(--highlight);object-fit:cover;flex-shrink:0}.account-initial{display:grid;place-items:center;font:19px Georgia,serif}.account-name{display:block;width:90px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.account-identity:hover .account-name{text-decoration:underline;text-underline-offset:4px}.account-skeleton{margin-left:16px}.account-skeleton .account-avatar{opacity:.5}.account-skeleton .account-name{color:var(--muted)}
+.account-dropdown{position:relative;max-width:none;margin:0;padding:0;border:0;color:var(--ink)}.account-dropdown>summary{display:grid;place-items:center;list-style:none;min-width:32px;min-height:44px;font:22px Arial,sans-serif}.account-dropdown>summary::-webkit-details-marker{display:none}.account-popover{position:absolute;right:0;top:calc(100% + 10px);width:260px;max-width:90vw;padding:8px;background:var(--paper);border:1px solid var(--line);box-shadow:0 12px 35px #0002;z-index:70}.account-popover-head{display:flex;align-items:center;justify-content:space-between;padding:4px 8px 9px}.account-popover-head .eyebrow{font-size:9px;color:var(--muted)}.account-popover>a,.account-popover>button,.moderator-menu>a{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:10px 12px;border:0;background:none;text-decoration:none;text-align:left;font:13px Arial,sans-serif;color:var(--ink)}.account-popover>a:hover,.account-popover>button:hover,.moderator-menu>a:hover{background:var(--highlight)}.moderator-menu{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}.theme-toggle{display:grid;place-items:center;width:42px;height:42px;border:0;background:none;padding:8px;border-radius:50%;color:var(--ink)}.theme-toggle:hover{background:var(--highlight)}.theme-toggle svg{transition:transform .25s}.theme-toggle.is-dark svg{transform:rotate(30deg)}
+.annotation-vote-counts{display:inline-flex;gap:5px;font:14px/1.4 Arial,sans-serif;white-space:nowrap;color:var(--muted)}.annotation-vote-counts .vote-chip{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:48px;min-height:36px;padding:5px 7px;background:none;color:inherit;border:1px solid transparent;border-radius:3px;font:inherit}.vote-chip>span:first-child{font-size:20px;line-height:1}.annotation-vote-counts button.vote-chip{min-height:44px;cursor:pointer}.annotation-vote-counts button.vote-chip:hover:enabled{background:var(--highlight);color:var(--ink)}.annotation-vote-counts button.vote-chip[aria-pressed=true]{border-color:var(--line);background:var(--highlight);color:var(--ink)}.annotation-vote-counts button:disabled{opacity:.6}.own-annotation-meta .annotation-vote-counts{flex-shrink:0}
+#reader-app .reader-title{padding-top:28px;padding-bottom:18px;max-width:1400px}.reader-title>.reader-author{font-size:11px;color:var(--muted);text-decoration:none}.reader-title>.reader-author:hover{text-decoration:underline}.reader-title h1{font:normal clamp(34px,4.1vw,55px)/1.12 Georgia,serif;letter-spacing:-1.3px;margin:10px 0 12px}.reader-edition{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:10px;color:var(--muted)}#reader-app .scene-heading{padding-top:12px;padding-bottom:12px}#reader-app .scene-heading h2{font-size:27px;margin:6px 0 8px}#reader-app .scene-heading #context{margin-top:10px;padding:7px 0;font-size:11px}#reader-app .scene-meta{font-size:11px}.scene-bar #scene-select{background:var(--paper)}#reader-app .scene-bar #scene-notes{margin-left:auto;white-space:nowrap}#reader-app .scene-bar #highlights{margin-left:0}.range-confirm>p{display:none}
+.annotator-directory{margin-top:30px}.annotator-directory .author-card h3{overflow-wrap:anywhere}.account-popover[hidden]{display:none}
+@media(max-width:800px){.account-menu{padding-left:8px;margin-left:4px}.account-name{width:72px}.account-avatar{width:30px;height:30px}.account-dropdown>summary{min-width:27px}.account-skeleton{margin-left:12px}.account-controls{gap:0}#reader-app .reader-title{padding-top:22px;padding-bottom:12px}.reader-title h1{font-size:34px;letter-spacing:-.7px}#reader-app .scene-heading h2{font-size:23px}#reader-app .scene-kicker{font-size:9px}#reader-app .scene-bar{gap:5px}#reader-app .scene-controls{flex:1;gap:3px}#reader-app .scene-controls>#previous-scene,#reader-app .scene-controls>#next-scene{min-width:28px;padding:5px;width:28px}#reader-app .scene-bar #scene-select{font-size:11px;gap:8px}#reader-app .scene-notes-button{font-size:0!important;width:31px;min-width:31px;padding:4px!important}#reader-app .scene-notes-button:before{content:'☷';font:20px Georgia,serif}.annotation-vote-counts{font-size:13px}.account-popover{width:248px}}
+@media(max-width:360px){.account-name{width:55px}#reader-app .scene-bar #highlights{font-size:0;width:32px;padding:4px}#reader-app .scene-bar #highlights:after{content:'◐';font-size:20px}.account-dropdown>summary{min-width:25px}}
+:root[data-theme=dark]{color-scheme:dark;--ink:#e7e6dc;--paper:#1e221f;--white:#272d28;--yellow:#484e2d;--muted:#b2b5a9;--line:#434c43;--highlight:#323c32}
+:root[data-theme=dark] header,:root[data-theme=dark] .dialog-head,:root[data-theme=dark] .note-top,:root[data-theme=dark] .reader-card-head,:root[data-theme=dark] [class*="dialogHeading"]{background:#303927}
+:root[data-theme=dark] :is(.passage-panel,.passage-panel-head,.note-actions-items,.note-actions-items button,.community-button,.passage-panel textarea,.passage-panel select,.note-nav button,.login-card,#library-tools input){background:var(--white);color:var(--ink);border-color:var(--line);box-shadow:none}
+:root[data-theme=dark] :is(.community-button.primary,.range-picker-controls button,.range-confirm button,.reading-editor>div>button:first-child){background:var(--yellow);color:var(--ink)}
+:root[data-theme=dark] :is(.range-active,.speech-text .highlight:hover,.speech-text .community-highlight:hover,.contents-row:hover,.contents-row.current,.scene-menu .scene-option:hover,.scene-menu .scene-option[aria-current=true],.passage-notes:hover,.passage-notes[aria-expanded=true]){background:var(--highlight)!important;color:var(--ink)}
+:root[data-theme=dark] #passage .speech-text :is(.highlight,.community-highlight){background:#30392d;color:var(--ink)}:root[data-theme=dark] #passage.clean .speech-text :is(.highlight,.community-highlight){background:transparent}
+:root[data-theme=dark] :is(.line-add.is-range-control,.line-add.is-remove,.line-bookmark:hover,.line-add:hover,.reading-editor,.speech-text .range-active){background:var(--highlight);color:var(--ink);border-color:var(--line)}
+:root[data-theme=dark] :is(details,.hero-bottom>p,.login-intro>p,.play-card p,.result p,.note-body blockquote,.report-details,.reader-note-quote,.composer-meta,.panel-signin,.panel-empty,.profile-empty,.annotation-idle small){color:var(--muted)}
+:root[data-theme=dark] :is(.reader-note,.reader-card-note,.editorial-reading,.range-confirm,.later-context,.spoiler-connection){border-color:var(--line)}
+:root[data-theme=dark] .note-actions-menu>summary:hover,:root[data-theme=dark] .note-actions-items button:hover{background:var(--highlight)}:root[data-theme=dark] .reader-avatar{background:var(--highlight);color:var(--ink)}:root[data-theme=dark] .reader-note-quote{background:none}:root[data-theme=dark] .bookmark-remove svg{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.theme-toggle svg{transition:none}}
+.account-menu.account-skeleton{margin-left:10px;gap:3px}.account-placeholder-chevron{display:grid;place-items:center;width:32px;min-height:44px;color:var(--muted)}.reader-card-stats{align-items:center}
+@media(max-width:800px){header{position:relative}header .brand{font-size:21px}header .account-name{display:none}header>nav>.account-controls,header>nav>.account-menu{position:absolute;top:9px;right:5%;margin:0;padding:0;border:0}#reader-app header{padding-bottom:7px}#reader-app header>nav{flex-basis:100%;margin-left:0;justify-content:flex-start;gap:8px}.account-menu.account-skeleton{margin:0}.account-placeholder-chevron{width:27px}}
+.play-card .play-statistics,.play-statistics-window{font:12px/1.6 Arial,sans-serif;color:var(--muted);margin:10px 0 0;min-height:1.6em;font-variant-numeric:tabular-nums}.play-statistics-window{font-size:11px;margin:0 0 12px}
+.account-identity .account-name { width: auto; max-width: 90px; }
+.account-chevron { display: block; }
+.account-dropdown > summary { border-radius: 4px; }
+.account-dropdown > summary:hover { background: var(--highlight); }
+.account-dropdown[open] > summary .account-chevron { transform: rotate(180deg); }
+.site-navigation > a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 800px) {
+  header > .site-navigation { flex-basis: 100%; flex-wrap: wrap; margin-inline-start: 0; justify-content: flex-start; gap: 8px; }
+}
+
+.account-dropdown.is-guest > summary { display: flex; align-items: center; gap: 3px; }
+.account-dropdown.is-guest > summary .account-identity { cursor: pointer; }
+
+/* Keep the title catalogue easy to scan on small screens. */
+@media(max-width:600px){
+  .collection-page .shelf-heading{gap:10px;padding-top:24px;padding-bottom:8px}
+  .collection-page .shelf-toolbar{margin:4px 0 6px}
+  .catalogue-az .play-card{padding:14px 0}
+  .catalogue-az .play-card h3{font-size:23px;margin:5px 0 0}
+  .catalogue-az .play-card-content > p:not(.play-statistics){display:none}
+  .catalogue-az .play-card .play-statistics{margin:5px 0 0;min-height:0}
+}
+@media(max-width:480px){
+  .collection-page .site-header{flex-wrap:nowrap}
+  .collection-page .site-header > .site-navigation{width:auto;flex:0 0 auto;margin-left:auto;justify-content:flex-end;flex-wrap:nowrap;padding-right:64px}
+}
+
+@media(max-width:600px){
+  .library-home .collection-main{padding-top:12px}
+  .library-home .collection-intro{padding:0;border:0}
+  .library-home .collection-intro > .eyebrow{display:none}
+  .library-home .collection-intro h1{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+  .library-home .collection-intro-bottom:empty{display:none}
+  .library-home .collection-intro-bottom:not(:empty){padding-bottom:8px}
+}

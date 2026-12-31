@@ -1,0 +1,3 @@
+export default function VoteCounts({upvotes=0,downvotes=0,vote=0,onVote,disabled=false,author='this reader'}){
+ return <span className="annotation-vote-counts">{[[1,upvotes,'Upvote','Upvotes','↑'],[-1,downvotes,'Downvote','Downvotes','↓']].map(([direction,count,action,label,arrow])=>onVote?<button className="vote-chip" key={direction} type="button" disabled={disabled} aria-label={action+' interpretation by '+author} aria-pressed={vote===direction} onClick={()=>onVote(vote===direction?0:direction)} title={label}><span aria-hidden="true">{arrow}</span><span>{count}</span></button>:<span className="vote-chip" key={direction} aria-label={count+' '+label.toLowerCase()} title={label}><span aria-hidden="true">{arrow}</span><span>{count}</span></span>)}</span>;
+}

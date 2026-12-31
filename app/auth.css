@@ -1,0 +1,20 @@
+.account-login{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--ink);padding:8px 13px;text-decoration:none;font-size:12px;white-space:nowrap;margin-left:8px;border-radius:3px}
+.account-login:hover{background:var(--ink);color:var(--yellow)}
+.account-menu{display:flex;align-items:center;gap:10px;margin-left:10px;border-left:1px solid #17171730;padding-left:16px}
+.account-loading{font-size:11px;color:var(--muted);margin-left:10px}
+.account-menu .cl-userButtonTrigger{min-height:44px}
+.clerk-signin-root,.clerk-signin-box{width:100%;max-width:100%}
+.clerk-signin-box{box-shadow:none}
+.clerk-signin-card{box-shadow:none;border:0;padding:0}
+.login-header{justify-content:space-between}.back-to-reader{font-size:12px;text-decoration:none}.back-to-reader:hover{text-decoration:underline}
+main.login-layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);align-items:center;gap:70px;max-width:1232px;padding:95px 0 100px;margin:auto}
+.login-intro h1{font-size:clamp(45px,5vw,74px);line-height:1.04;letter-spacing:-2.5px;margin:27px 0}
+.login-intro>p{font-size:16px;line-height:1.85;color:#55554e}.login-footnote{display:block;font-size:11px;color:var(--muted);margin-top:40px}
+.login-card{padding:36px;background:var(--white);border:1px solid var(--ink);box-shadow:8px 8px 0 #e4e2d8}
+.login-card h2{font:normal 37px/1.15 Georgia,serif;letter-spacing:-1px;margin:18px 0 13px}.login-card-heading>p{font-size:14px;color:var(--muted);margin-bottom:25px}
+.login-message{background:#f4f06a55;border:1px solid #b5b239;padding:14px 16px;font-size:13px;line-height:1.7;margin:0 0 22px}
+.login-privacy{font-size:11px;color:var(--muted);line-height:1.85;margin:23px 0}.continue-without{display:block;border-top:1px solid var(--line);padding-top:20px;text-decoration:none;font-size:12px}.continue-without:hover{text-decoration:underline}
+@media(max-width:1360px){main.login-layout{margin-left:6%;margin-right:6%}}
+@media(max-width:900px){main.login-layout{gap:35px}.login-card{padding:28px}.account-name{max-width:90px}}
+@media(max-width:800px){header nav{flex-wrap:wrap;align-items:center}.account-login{font-size:11px;padding:6px 10px;gap:7px}.account-menu{padding-left:10px;gap:6px}.account-name{max-width:85px}main.login-layout{display:flex;flex-direction:column;align-items:stretch;gap:30px;padding-top:40px;padding-bottom:55px}.login-intro h1{font-size:49px;letter-spacing:-2px}.login-footnote{margin-top:20px}.login-card{padding:26px}.login-card h2{font-size:33px}.back-to-reader{font-size:11px}.login-header{flex-wrap:nowrap}}
+@media(max-width:380px){.login-header{display:flex;gap:12px}.login-header .brand{font-size:20px}.login-intro h1{font-size:42px}.login-card{padding:22px}.provider-button{font-size:12px;padding:12px}.account-login{margin-left:0}.account-menu{margin-left:0}}

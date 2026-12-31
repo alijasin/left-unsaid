@@ -1,0 +1,1 @@
+export default function ModeratorBadge(){return <svg className="moderator-badge" width="14" height="16" viewBox="0 0 20 22" fill="none" stroke="currentColor" strokeWidth="1.5" role="img" aria-label="Moderators only"><path d="M10 2 17 5v6c0 4-4 7-7 9-3-2-7-5-7-9V5z"/><path d="m7 10 2 2 4-4"/></svg>;}
