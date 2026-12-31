@@ -1,6 +1,8 @@
 # Left Unsaid
 
-[Left Unsaid](https://leftunsaid.org) is a place to read and annotate classic literature. This repository includes the reader interface, annotation APIs and a standalone reading example.
+**[Read online at leftunsaid.org](https://leftunsaid.org)**
+
+Left Unsaid is a place to read and annotate classic literature. This repository includes the reader interface, annotation APIs and a standalone reading example.
 
 ## Explore
 
